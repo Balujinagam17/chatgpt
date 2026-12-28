@@ -1,1 +1,3 @@
-# chatgpt
+# hlooo namasteey
+aadham
+sabhaku namaskaram
