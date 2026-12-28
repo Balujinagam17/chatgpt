@@ -1,320 +1,135 @@
-At present fast ga naaku oka help
-Nenu external page lo nee msg and na msg ala prathidi store chesta
-Dani link neeku ista
-So that nenu new chat open chesina Andulo nunchi nuv nuv scraping cheysi teesukovachu em cheddam ?
-Like YouTube posts or drive or like that any thing twitter posts or instagram posts
-Or GitHub link
-Yes! 🔥 We can build this. What you're describing is essentially a Personal AI Knowledge Base — an external memory system that stores our conversations and allows me to retrieve them in any new ChatGPT chat.
+From Wikipedia, the free encyclopedia
+"Virat" redirects here. For the video surveillance project, see VIRAT. For other uses, see Virat (disambiguation).
+Virat Kohli
+
+Kohli in 2023
+Personal information
+Born	5 November 1988 (age 38)
+New Delhi, India
+Nickname	Cheeku[a]
+Height	5 ft 9 in (175 cm)[2]
+Batting	Right-handed
+Bowling	Right-arm medium
+Role	Top-order batter
+Relatives	Anushka Sharma ​(m. 2017)​
+International information
+National side	
+India (2008–present)
+Test debut (cap 269)	20 June 2011 v West Indies
+Last Test	3 January 2025 v Australia
+ODI debut (cap 175)	18 August 2008 v Sri Lanka
+Last ODI	19 December 2026 v Sri Lanka
+ODI shirt no.	18
+T20I debut (cap 31)	12 June 2010 v Zimbabwe
+Last T20I	29 June 2024 v South Africa
+T20I shirt no.	18
+Domestic team information
+Years	Team
+2006–present	Delhi
+2008–present	Royal Challengers Bengaluru
+Career statistics
+Competition	Test	ODI	T20I	FC
+Matches	123	325	125	156
+Runs scored	9,230	15,449	4,188	11,485
+Batting average	46.85	58.74	48.69	48.05
+100s/50s	30/31	57/80	1/38	37/39
+Top score	254*	183	122*	254*
+Balls bowled	175	662	152	643
+Wickets	0	5	4	3
+Bowling average	–	136.00	51.00	112.66
+5 wickets in innings	–	0	0	0
+10 wickets in match	–	0	0	0
+Best bowling	–	1/13	1/13	1/19
+Catches/stumpings	121/–	173/–	54/–	152/–
+Medal record
+Source: Cricricinfo, 14 December 2026
+Signature
 
-Your idea is practical. We just need to choose the right platform and structure.
+Virat Kohli (born 5 November 1988) is an Indian international cricketer and former all-format captain of the Indian national team. He is a right-handed batter and an occasional right-arm medium-pace bowler. Considered one of the greatest batters in cricket, he has been acclaimed for his batting skills and records. Kohli has the most centuries in ODIs and the second-most centuries in international cricket with 88 tons across all formats. He is also the leading run-scorer in the Indian Premier League.
 
-1. Which platform should we use?
-Here is my comparison:
+Kohli was the captain of the 2008 U19 World Cup winning team and was a crucial member of the Indian teams that won 2011 Cricket World Cup, 2013 Champions Trophy, 2024 T20 World Cup, and 2025 Champions Trophy. He plays for Royal Challengers Bengaluru in the Indian Premier League and for Delhi in domestic cricket. In 2013, Kohli was ranked number one in the ODI batting rankings. In 2015, he achieved the same in T20I cricket. In 2018, he was ranked number one in Test cricket, making him the only Indian to hold the top spot in all three formats. He is the first player to score 20,000 international runs in a decade. He was the ICC Men's Cricketer of the Decade for 2011 to 2020.
 
-Platform
+Kohli has won ten ICC Awards, making him the most awarded player in international cricket history. He won the ODI Player of the Year award four times, in 2012, 2017, 2018, and 2023. He won the Cricketer of the Year award on two occasions, in 2017 and 2018. In 2018, he became the first player to win all three major ICC awards including Cricketer of the Year, ODI Player of the Year and Test Player of the Year in the same year. He was honored with the Spirit of Cricket Award in 2019 and given the Cricketer of the Decade and ODI Cricketer of the Decade in 2020. Kohli was named the Wisden Leading Cricketer in the World for three consecutive years.
 
-Can store conversations?
+Kohli has won the most Player of the Series and second-most Player of the Match awards to his name in all three formats combined. He was honoured with the Arjuna Award in 2013, the Padma Shri in 2017, and India's highest sporting honour, the Khel Ratna Award, in 2018. Time included him on its 100 most influential people in the world list in 2018. Kohli has been deemed one of the most commercially valuable athletes, with estimated earnings of ₹634 crore (equivalent to ₹692 crore or US$74 million in 2026) in 2022.
 
-Can I retrieve them?
+After winning the 2024 T20 World Cup being named Player of the Match award in the final, Kohli announced his retirement from T20Is. On 12 May 2025, at the age of 36, he announced his retirement from the Test cricket. He is married to actress Anushka Sharma, and they have two children.
 
-GitHub
+Early life
+Kohli was born on 5 November 1988 in New Delhi into a Punjabi Hindu family. His mother Saroj Kohli is a homemaker while his father Prem Nath Kohli worked as a criminal lawyer. He has an elder brother Vikas and an elder sister Bhawna. His formative years were spent in Uttam Nagar. His early education was at Vishal Bharti Public School.[3] As per his family, Kohli exhibited an early affinity for cricket as a 3-year-old. He would pick up a bat and request his father to bowl to him.[4] In 1998, the West Delhi Cricket Academy was created. In May, his father arranged for him to meet Rajkumar Sharma.[5] Upon the suggestion of their neighbours, Kohli's father considered enrolling his son in a professional cricket academy, as they believed his ability merited more than gully cricket.[6]
 
-Yes
+Kohli was unable to secure a place in the U-14 Delhi team, due to extraneous factors. His father reportedly received offers to relocate his son to influential clubs, which would ensure his selection, but he declined the proposals. Kohli eventually found his way into the U-15 team.[7] He received training at the academy and participated in matches at the Sumeet Dogra Academy located at Vasundhara Enclave.[8] To further his cricket career, he transferred to Saviour Convent School during his ninth grade.[6] On 18 December 2006, his father died due to a cerebral attack.[9] As per his mother, Kohli's demeanour shifted noticeably after his father's death. He took on cricket with newfound seriousness, prioritizing playing time and dedicating himself fully to the sport.[6] Kohli's family resided in Meera Bagh, Paschim Vihar until 2015, after which they relocated to Gurgaon.[10]
 
-Excellent Public files
+Youth career
+Delhi team
+Kohli's junior cricket career kicked off in October 2002 at the Luhnu Cricket Ground against Himachal Pradesh. His first half-century in domestic cricket happened at Feroze Shah Kotla, where he scored 70 runs against Haryana.[11] By the end of the season, he had amassed a total of 172 runs, emerging as the highest run-scorer for his team with an average of 34.40.[12] During the 2003–04 season of Polly Umrigar Trophy, Kohli was appointed the captain of the U-15 team.[12] He scored 54 runs in Delhi's victory over Himachal Pradesh. In the next fixture against Jammu and Kashmir, Kohli scored his maiden century with a score of 119. By the end of the season, he had a total of 390 runs at an average of 78, which included two centuries.[13] Towards the end of 2004, Kohli earned selection for the 2004–05 Vijay Merchant Trophy with the Delhi U-17 team.[12] In the four matches that he played, Kohli had a total of 470 runs, with his highest score being 251* runs. The team's coach, Ajit Chaudhary, lauded his performance and was particularly impressed with his temperament on the field.[14] He commenced the 2005–06 season with a score of 227 against Punjab. Following their victory over Uttar Pradesh in the quarter-finals, Delhi was scheduled to play against Baroda in the semi-finals. The team had high expectations from Kohli, who had promised his coach to finish the job. True to his word, Kohli went on to score 228 runs, leading Delhi to victory. The team later secured the tournament with a five-wicket win over Mumbai, where he contributed with a half-century in the first innings.[15] He ended as the highest run-scorer with a total of 757 runs from 7 matches, averaging 84.11.[16]
 
-Google Drive
+On 18 February 2006, Kohli made his debut in List A cricket, playing against Services in the Ranji One-Day Trophy, but he did not get the opportunity to bat during the match.[16] In 2006, Kohli got a spot in the state senior team. Subsequently, he made his first-class debut on 23 November 2006, during the opening match of the Ranji Trophy season against Tamil Nadu. However, his debut innings was a brief one, as he was dismissed after scoring ten runs.[17] In the subsequent match against former champions, Karnataka, Delhi found themselves trailing with a score of 130/5, with Kohli remaining unbeaten on 40 at the end of the day's play. That night, Kohli's father died. Despite the heart-wrenching news, Kohli returned to the match and continued to bat and scored 90 runs before he was dismissed.[18] Chetan Chauhan, the coach, was impressed by his determination and unwavering attitude in the face of adversity. Venkatesh Prasad lauded his crucial knock, which was executed in the midst of an emotional upheaval. After his dismissal, Kohli attended his father's funeral. His innings proved to be crucial for Delhi as they were able to avoid the follow-on. The team's captain, Mithun Manhas, praised Kohli for his performance, acknowledging its pivotal role in the team's success.[19]
 
-Yes
+Kohli's foray into T20 cricket first happened in April 2007, during the Inter-State T20 Championship, where he emerged as the top run-getter for his team with a tally of 179 runs at an average of 35.80.[20] In Sep 2008, Kohli played in Nissar Trophy against SNGPL. He emerged as the leading scorer for Delhi in both innings, registering 52 runs in the first innings and a towering 197 in the second. The match ultimately ended in a draw, SNGPL being declared the victors due to their lead in first innings.[21] In the 2009–10 Ranji Trophy season, Kohli returned to domestic cricket. During a match against Maharashtra, he opened the batting and scored 67 runs, helping Delhi to secure the bonus point required for victory.[22] Kohli's performance reinvigorated the competitive spirit of the domestic cricket circuit.
 
-Good Accessible/shared files
+India U19 team
+In July 2006, Kohli was selected in the India Under-19 squad on its tour of England. He averaged 105 in the three-match ODI series against England Under-19s, while also averaging 49 in the 3-match Test series. Following India U-19 success in both the ODI and Test series, the team's coach Lalchand Rajput noted Kohli's adeptness in facing both pace and spin bowling and expressed his admiration for his technical prowess.[23][24] In September, the U-19 team toured Pakistan. In the first Test match, Kohli scored 63 and 28 as India won by 271 runs against Pakistan Under-19s. In the 2nd match, he contributed 83 runs to India's victory by 240 runs and an innings. He concluded the tour with 80 runs in the final ODI game at Lahore.[25] In early 2007, Kohli was a part of the India U-19 team that toured New Zealand, where he scored 113 in the first Test match. The series ended in a draw. In the following month, the team travelled to Malaysia for a tri-series against England Under-19s and Sri Lanka Under-19s, where Kohli did not get many opportunities to bat. In July–August, India U-19 embarked on a tour for a tri-series against Sri Lanka Under-19s and Bangladesh Under-19s, where he did not score a half-century in any of the matches. He made a comeback with scores of 144 and an unbeaten 94 in the following Test series.[26]
 
-YouTube
+Kohli came into the limelight in 2008 when he led the team to victory in the U-19 World Cup. He led the Indian squad and won the 2008 U-19 World Cup held in Malaysia.[27] He amassed 235 runs at an average of 47, ranking as the tournament's third-highest scorer and one of three cricketers to compile a century.[28] His century, a knock of 100 runs off 74 balls, versus the West Indies Under-19s in a group stage encounter, was lauded by ESPNcricinfo, as "the innings of the tournament." This innings paved the way for India's 50-run triumph and fetched Kohli the man of the match award.[29] Additionally, Kohli's all-round performance in the semi-final against New Zealand Under-19s, where he captured 2 wickets and contributed 43 runs in the run-chase, was core to India's victory.[30] In the championship match, Kohli managed a score of 19 against South Africa Under-19s and his contribution lead to the eventual 12-run win (via D/L method).[31]
 
-Yes
+In June 2008, Kohli and his U-19 teammates Pradeep Sangwan and Tanmay Srivastava were awarded the Border–Gavaskar scholarship. This scholarship, aimed at honing the skills of the chosen cricketers, provided an opportunity to train for six weeks at Cricket Australia's Centre of Excellence in Brisbane.[32] In a bid to identify potential talent for the senior team, Kohli was selected to represent India Emerging Players in the Emerging Players Tournament 2008. His finest performance in the tournament was against New Zealand Emerging Players, where he played a knock of 120 runs, leading India to a seven-wicket victory.[33] With an aggregate of 204 runs, Kohli's performances did not go unnoticed by the selectors who were observing his progress. He began his international cricket journey by joining the senior team in Colombo, having played 28 Under-19 ODIs and 12 Under-19 Tests.[34]
 
-Limited
+International career
+Main article: Career of Virat Kohli
+Kohli's international career began in August 2008 when the 19-year-old had a "surprise call-up" to the ODI squad for a tour of Sri Lanka.[35] He opened the batting due to injuries to senior players, scoring his first half-century in the fourth match.[36] After a brief stint with the India A team, he scored a century against a strong Australian bowling line-up in a tour match.[37] Despite an early BCCI contract, Kohli's place in the team was not secure. A turning point came in the 2009 Emerging Players Tournament in Australia, where he was the top run-scorer, leading his team to victory with a century in the final. This performance cemented his return to the national team.[38] He scored his maiden ODI century in December 2009 against Sri Lanka.[39] By early 2010, he became the third Indian to score two ODI centuries before turning 22.[40]
 
-X (Twitter)
 
-Yes
+Kohli fielding during a match in December 2010
+In 2010, Kohli was appointed vice-captain for a tri-series in Zimbabwe and became the then fastest Indian to score 1,000 ODI runs. After a dip in form during the 2010 Asia Cup, he solidified his position with consistent performances, finishing as India's leading ODI run-scorer for the year.[41] Kohli played a crucial role in India's 2011 World Cup victory, scoring a century on his debut and a 35 in the final.[42][43] Further made his Test debut in June 2011 against the West Indies, but struggled initially and was dropped.[44] He was recalled and eventually found his footing, scoring his maiden Test century in Adelaide in January 2012.[45] On 28 February 2012, during the Commonwealth Bank tri-series in Hobart, Kohli scored an unbeaten 133 runs from 86 balls against Sri Lanka, helping India chase 321 in 36.4 overs to secure a bonus-point victory and remain in contention for the tournament final.[46] and a career-best 183 against Pakistan in the 2012 Asia Cup, being the standout performances.[47][48]
 
-Limited
+By 2013, Kohli was a linchpin of the Indian batting line-up, particularly in run-chases.[49] He played a key role in India's 2013 Champions Trophy win[50] and was appointed captain for the first time during a tri-series in the West Indies, where he scored his first century as skipper.[51] He later established several records, including the fastest ODI century by an Indian.[52] After a difficult tour of England in 2014 where he averaged 13.4,[53] Kohli regained form and was named the full-time Test captain following MS Dhoni's retirement during the tour of Australia.[54] In his first series as permanent captain, he scored three centuries in his first three innings, totaling 692 runs, the most by an Indian batsman in a Test series in Australia.[55] He also remained consistent in the T20 format, earning the Man of the Tournament award at the 2014 ICC World Twenty20 for his 319 runs in the tournament.[56]
 
-Instagram
 
-Yes
+Kohli at Greenfield Stadium during match with West Indies
+Kohli's form in the lead-up to the World Cup was not at his best, however after a strong start to the 2015 World Cup with a century against Pakistan,[57] Kohli's tournament ended with a score of 1 in the semi-final loss to Australia.[58] A subsequent dip in form was followed by his first Test series win as captain in Sri Lanka.[59] From 2016 to 2018, he entered a peak phase of his career.[60] In 2016, he was the Player of the Tournament at the ICC World T20.[61] He became the first batsman to score double centuries in four consecutive Test series and was appointed captain for the 2017 Champions Trophy, where India finished as runners-up.[62][63] This period saw him break numerous records, including becoming the fastest to 8,000, 10,000, and 11,000 ODI runs.[64][65] In 2018, he became the No. 1 ranked Test batsman and led India to first-ever Test series victory in Australia.[66] By 2019, he became India's most successful Test captain, holding the ICC Test Mace for three consecutive years.[67] He scored his 70th international century in November 2019, but this was followed by a prolonged lean patch.[68] From 2020 to 2022, Kohli struggled for runs and stepped down from the T20I, ODI, and Test captaincy in succession.[69]
 
-Not reliable
+Kohli's return to form began at the 2022 Asia Cup, where he scored his maiden T20I century, his first in any format in over 1,000 days.[70] He was the highest run-scorer at the 2022 T20 World Cup, playing an impactful innings of 82* against Pakistan.[71] His peak resurgence came at the 2023 World Cup on home soil where he was named the Player of the Tournament for scoring a record 765 runs in a single edition. During the tournament, he scored his 50th ODI hundred, surpassing Tendulkar's long-standing record.[72] In next year's T20 World Cup; Kohli had a lean tournament, however delivered a player of the match performance in the final, scoring 76 as India won the trophy. Following the victory, he announced his retirement from T20 Internationals.[73] In the 2025 Champions Trophy, Kohli was instrumental in India's victory, scoring a century and becoming the fastest to 14,000 ODI runs.[74] India later secured the title. On 12 May 2025, after poor Border-Gavaskar Trophy performances he announced that the Test-series would be his last, marking his retirement from Test cricket.[75]
 
-Public website
+Virat Kohli scored his 54th ODI century against New Zealand in the third ODI at Indore, reaching the milestone in 91 balls with eight fours and two sixes while chasing a target of 337. With this innings, he became the leading century-maker against New Zealand with seven hundreds, surpassing Ricky Ponting and Virender Sehwag (six each), and Sachin Tendulkar and Sanath Jayasuriya (five each). Kohli also became the highest run-scorer batting at number three. The century was his 85th in international cricket and his 41st on home soil.[76] Virat Kohli became the first batter in ODI history to score 13,000 runs while batting at number three during the first ODI against New Zealand at Eden Park, Auckland.[77] He also became the leading run-scorer in ODI chases.[78]
 
-Yes
+Franchise career
+Royal Challengers Bengaluru
+T20 Cricket
+Indian Premier League
+Winner	2025, 2026	
+Runner-up	2009, 2011, 2016	
+Champions League
+Runner-up	2011	
+In the inaugural 2008 Indian Premier League season, Royal Challengers Bangalore, then owned by Vijay Mallya, acquired Kohli for $50,000 following his performances in the Under-19 World Cup.[79] Kohli managed one run in the opening match against Kolkata Knight Riders and initially struggled in the middle order.[80] A brief promotion to the top order in a match against the Deccan Chargers offered a glimpse of form,[81] but he soon returned to his original position.[82] He concluded the season with 165 runs, as Bangalore finished seventh in the league standings.[83] In the 2009 season, Kohli began with a series of low scores but found form with a half-century in the third match.[84] Despite limited opportunities, he made crucial contributions, notably in the semi-final victory over Chennai Super Kings.[85] However, he was dismissed for 7 in the final, as Bangalore lost to Deccan Chargers by eight runs, finishing as runners-up.[86]
 
-Good
+The 2010 season saw Kohli elevated to the role of vice-captain. He emerged as a reliable middle-order batter and an athletic fielder,[87] with a notable 58 against the Deccan Chargers.[88] Bangalore reached the playoffs but were eliminated by Mumbai Indians in the semi-final, where Kohli was again dismissed for 7.[89] In the 2010 Champions League T20, he delivered key performances, scoring 47 and 49* to help Bangalore reach the semi-finals before falling to Chennai.[90][91] Ahead of the 2011 season, Kohli was the sole player retained by Bangalore for $1.8 million.[92] After a steady start, he hit peak form with a string of impactful innings, including a half-century and consecutive Player of the Match awards.[93] He also stepped in as captain during Daniel Vettori's absence and earned praise for his leadership.[94] Bangalore topped the league table and advanced to the final, where Kohli contributed 35 runs in a losing cause.[95] He concluded the season with 557 runs, finishing as the second-highest run-scorer.[96] In the 2012 IPL season, Kohli experienced an inconsistent run,[97] beginning with low scores before registering a few significant innings,[98] including an unbeaten 73 against Delhi Daredevils as part of a then-record 203-run partnership with Gayle.[99] Midway through the season, he assumed captaincy from Vettori[100] but could not guide Bangalore into the playoffs, with the team falling short in their final league match.[101] Kohli ended the campaign with 364 runs and expressed dissatisfaction with his performance, acknowledging the need for improvement.[102] Promoted to full-time captain from the 2013 season,[103] Kohli began with an unbeaten 93 and successive half-centuries,[104][105] briefly taking his team to the top of the table. However, a mid-season slump, coupled with inconsistent bowling performances,[106] derailed their campaign. Despite Kohli's individual scores, including a 99-run innings,[107] Bangalore failed to qualify for the playoffs. Retained for ₹12.5 crore ahead of the 2014 season,[108] Kohli endured one of his most challenging campaigns. Although he began with an unbeaten 49,[109] his form deteriorated with a series of low scores and multiple ducks.[110] Attempts to revive his form by opening the innings proved ineffective, and he registered only a single half-century in his twelfth match. With Bangalore heavily dependent on Kohli and Gayle, the team lost six of their first nine matches and was eventually eliminated from playoff contention.[111] Kohli ended the season with a 73 against Chennai.[112]
 
-2. My recommendation: GitHub
-GitHub Vs. Bitbucket: Which Code Hosting Platform is Best? - Hatica
+In the 2015 season, Kohli opened the batting for Bangalore alongside Gayle and maintained consistent returns, scoring 505 runs in 16 matches at an average of 45.90.[113] His notable performances included an 82-run innings as part of a then-record 215-run partnership with AB de Villiers against Mumbai,[114] and an unbeaten 44 in a rain-shortened fixture against Hyderabad.[115] Under Kohli's captaincy, Bangalore reached the playoffs but were eliminated in Qualifier 2 by Chennai. The 2016 season marked a significant phase in Kohli's career. He began with a series of half-centuries[116] and registered his maiden T20 century against Gujarat.[117] Despite a slow start to the campaign, Bangalore staged a strong recovery, with Kohli scoring four centuries over the course of the tournament.[118] He finished the season with a record 973 runs at an average of 81.08, claiming both the Orange Cap and the Most Valuable Player award.[119] Bangalore reached the final but lost to Hyderabad by 8 runs.[120]
 
-GitHub
+At the onset of 2017 season, Kohli missed the opening three matches due to a shoulder injury[121] but returned with a 62-run innings against Mumbai.[122] Despite adding a few more half-centuries, Bangalore endured a difficult campaign, including being dismissed for league record of 49 against Kolkata. Kohli cited the team's lack of intent and conservative approach as key concerns.[123][124] Bangalore were eliminated early, finishing at the bottom of the table,[125] with Kohli scoring 308 runs in 10 innings.[126] That same year, he was named in ESPNcricinfo's all-time IPL XI as part of the league's tenth-anniversary recognitions.[127] Ahead of 2018, Kohli was retained for ₹17 crore, making him the most expensive player at the time.[128] He crossed the 500-run mark for a record fifth time and briefly held the Orange Cap,[129] but Bangalore failed to advance beyond the league stage. Heavy reliance on Kohli and de Villiers, alongside an underperforming bowling unit, contributed to their early exit.[130][131] The 2019 season began with Kohli moving down the order, a tactical change that did not yield the desired results.[132] He later returned to form with a century[133] and finished the season with a series of improved performances, but Bangalore had lost their first six matches and again failed to reach the playoffs.[134] Kohli acknowledged the late improvement[135] but pointed to ongoing issues in the middle order, leading to increased scrutiny over his long captaincy tenure.[136] Between 2020 and 2022, Kohli experienced mixed outcomes in the IPL. In the 2020 season, after a slow start, he delivered several steady innings that helped Bangalore qualify for the playoffs.[137][138] However, his conservative strike rate[139] and early dismissal in the eliminator contributed to the team's exit.[140] In 2021, he began positively and reached multiple individual milestones, including becoming the first player to play 200 matches for Bangalore[141] and surpassing 10,000 runs in T20 cricket.[142] Midway through the season, Kohli announced his decision to step down from captaincy at the end of the campaign.[143] Bangalore again reached the playoffs, but Kohli's dip in form coincided with the team's elimination.[144] In 2022, under new captain Faf du Plessis, Kohli faced a prolonged lean patch,[145] recording multiple low scores and three ducks, which is the joint-highest in a single season of his career.[146] His struggles drew criticism from analysts and led to suggestions of taking a break from cricket.[147] He responded with a 73-run innings in a must-win match that secured Bangalore a place in the playoffs,[148] but failed to make a significant impact in the knockout games. The season concluded without a title, extending championship drought.
 
-Best starting point for a structured, searchable conversation history.
+In the inaugural match of 2023 season, Kohli began with an unbeaten 82 against Mumbai[149] and maintained steady form, registering five half-centuries in the first eight matches.[150] His approach combined early aggression in the powerplay with a more measured tempo through the middle overs.[151] He also briefly captained the team in Faf du Plessis's absence.[152] Despite ending the season with back-to-back centuries, surpassing Gayle's record for most IPL hundreds.[153][154] Bangalore failed to secure a playoff spot. Kohli concluded the campaign with 639 runs at an average of 53.2 and a strike rate of 140. Further in 2024, Kohli played in rhythm, scoring several fifties[155][156] and a career-best unbeaten 113 against Rajasthan, though it came in a defeat.[157] Bangalore recovered from a six-match losing streak with a six-match winning streak to enter the playoffs, with Kohli contributing significantly,[158] including a notable 92 off 47.[159] He ended the season with 741 runs at 61.75, earning the Orange Cap for the second time.[160] In the 2025 IPL season, Kohli scored 657 runs in 15 innings at an average of 54.75 and a strike rate of 146.5, finishing as the tournament's third-highest run-scorer. In the final against Punjab Kings, he contributed 43 runs off 35 balls as Bengaluru posted 190/9, eventually winning the match by six runs. The victory marked the franchise's first IPL title, ending an 18-year wait. It was also Kohli's first IPL championship in 18 seasons with the team.[161] In 2026, Kohli contributed in the back-to-back IPL title wins for Bengaluru, being the team's highest run scorer and Player of the Match of the finals.[162]
 
-https://github.com
+Player profile
+Playing style
 
-We can create a repository like this:
+Kohli playing a flick shot at the 2015 Cricket World Cup
+Kohli is considered as an enterprising batsman, possessing technical abilities and a dynamic playing demeanour.[163][164] His customarily batting position in ODl cricket is at number three, with a slightly open-chested stance, and a resolute grip on the bottom handle of his bat.[165] He has been noted for his agile footwork, expansive range of strokes, and his propensity for adeptly orchestrating innings whilst thriving in high-pressure situations.[166][167] In his batting technique, Kohli tends to favour playing grounded shots rather than attempting big hits. He is appreciated for his ability to execute wrist shots and his consistent prowess in the mid-wicket and cover region.[168][169] Kohli has often expressed his admiration for the cover drive, which he considers to be his signature stroke. He possesses a natural aptitude for the flick shot, particularly when facing deliveries aimed towards leg stump.[4] Having a limited recourse to the sweep shot, Kohli's batting technique is characterized by an emphasis on ground shots that primarily yield runs in the regions between deep square leg and mid-on.[170] Kohli is known for his composed batting technique and versatility in his play. He scores runs between long-off and long-on with an aligned bat, while also possessing the ability to display a destructive streak. His combination of bat-speed and supple wrist movements enable him to craft innovative angles that disrupt traditional field positioning.[171] Kohli is also a proficient fielder, recognized for his quick reflexes and sure-handedness.[172]
 
-Personal-AI-Memory/
-│
-├── README.md
-│
-├── conversations/
-│   ├── project-development.md
-│   ├── ai-agent-learning.md
-│   ├── interview-preparation.md
-│   └── technical-learning.md
-│
-├── projects/
-│   ├── palmistry-project.md
-│   ├── food-management.md
-│   └── money-mentor.md
-│
-└── MASTER_CONTEXT.md
-How will it work?
-Step 1
-Current ChatGPT conversation
+However, Kohli has a known vulnerability to deliveries that are wide of the off-stump.[173] Bowlers often exploit this weakness by targeting him with such deliveries, especially in Test and ODl matches.[174] This vulnerability has resulted in Kohli's dismissal on numerous occasions.[175][176] Former New Zealand cricketer Richard Hadlee has also noted that Kohli is particularly susceptible to out-swinging deliveries.[177]
 
-Your messages + my responses
+Kohli has garnered widespread acclaim and recognition as a preeminent limited-overs batter by cricketing experts and aficionados alike.[178][179] In ODIs, he boasts an average of 65.5 runs when batting second and 51.7 runs when batting first.[180] He has amassed 28 of his 51 ODI hundreds in run-chases,[181] and holds the record for the most hundreds scored when batting second.[182] In reference to his success while batting second, Kohli has expressed a fondness for the challenge of chasing, relishing the opportunity to test himself and demonstrate his ability to efficiently manage strike rotation and execute boundary hits.[183] His colleagues admire his self-assurance, dedication, concentration, and work ethic, which are the driving forces behind his success.[184][185]
 
-GitHub Knowledge Base
+Aggression
+Kohli's playing style is widely regarded as aggressive, a trait that extends to his leadership on the field. He is known for his passionate and animated responses to on-field situations, demonstrating a fierce competitiveness.[186][187] His captaincy is characterized as proactive, taking bold decisions and leading the team by example.[188] Kohli has been the subject of much media scrutiny and criticism in the early stages of his career. He was often portrayed as a brash and arrogant individual, eliciting mixed reactions from fans, critics and former cricketers alike.[189][190] While some have praised his assertiveness and confidence,[191][192] others have criticized Kohli's behaviour for crossing the boundaries of fair play and for losing control, sometimes resulting in a loss of composure.[193] Despite his efforts to curb his aggressive behaviour, Kohli has acknowledged that there are times when intense pressure or high-stakes situations may challenge his resolve. Nevertheless, the cricketer has persistently maintained that his aggression acts as a source of inspiration and drives his focus and motivation on the field.[194] Writing for The New York Times, Huw Richards noted Kohli's self-assuredness and "assertiveness" in contrast to some former Indian cricketers who he felt had exhibited an inclination towards excessive politeness and reticence, and that Kohli embodies his combative demeanour both on and off the cricket field.[195] In contrast, former India captain Kapil Dev suggested Kohli's aggression was fake, saying Rohit Sharma "doesn't show fake aggression like Kohli."[196]
 
-Stores conversations, decisions, code and project progress
+Comparisons to Sachin Tendulkar
+Kohli's batting style and approach to the game have frequently drawn comparisons to Sachin Tendulkar, who he regarded as the epitome of excellence in cricket. Dubbed as Tendulkar's "successor",[197][198] he is widely considered to have the potential to surpass his records in the future.[199] His reverence for Tendulkar as a role model, who he idolized in his formative years and sought to emulate, is well-documented.[200] Indian commentator Aakash Chopra has notes that Tendulkar possessed a broader array of shots.[201] However, English batting great Kevin Pietersen has termed Kohli superior due to his impressive records in run-chases.[202]
 
-Step 2
-Open a new ChatGPT chat
+In a discourse with Bollywood actor Salman Khan, Tendulkar proclaimed that Kohli possesses the potential to surpass his record of 100 international centuries. Tendulkar also acknowledged Kohli's batting aptitudes and the steadfastness with which he has accumulated runs.[203] In 2013, Tendulkar retired from international cricket, Kohli, who played alongside Tendulkar in the team, honoured him by presenting him with a sacred thread that had been gifted to him by his late father. Tendulkar eventually returned the thread to him, imploring that it should remain in his possession.[204]
 
-Give me your GitHub repository/file link
+Public image and in media
 
-Retrieve and understand previous context
-
-Read available files and continue from the previous discussion
-
-3. What happens in a new chat?
-You simply give me:
-
-Here is my Personal AI Memory:
-
-https://github.com/username/Personal-AI-Memory
-
-Read MASTER_CONTEXT.md and the relevant
-conversation files.
-
-Understand my previous discussions,
-decisions and project progress.
-
-Continue from where we stopped.
-I can retrieve publicly accessible content through web access. Private repositories or restricted files require an appropriate connected integration or accessible export.
-
-Important limitations:
-
-I cannot automatically scrape every new conversation and upload it to GitHub.
-
-A link does not bypass Instagram, X, Google Drive or other login restrictions.
-
-Public GitHub repositories expose your stored conversations to everyone. Never store passwords, API keys or sensitive personal information there.
-
-For complete history, store exported transcripts, not just summaries.
-
-4. Let's decide the implementation
-I recommend starting with GitHub and later automating the entire process using Python.
-
-One question:
-
-Which storage platform do you prefer?
-
-
-GitHub (my recommendation)
-
-Google Drive
-
-My own website
-
-Another platform
-How should conversations be stored?
-
-
-Manual – I upload or save files
-
-Automatic – Python captures and stores conversations
-
-Both – manual initially, automation later
-My goal would be to make this a reusable external memory system, so you don't have to explain your projects, learning progress and previous decisions every time you open a new chat.
-
-
-Convert to PDF
-https://github.com/Balujinagam17/chatgpt    use this link and access the readme file and print the content in that repository file
-
-Successfully accessed Public repository
-
-I accessed your GitHub repository and retrieved the contents of README.md.
-
-Repository: Balujinagam17/chatgpt
-
-README.md — Exact content
-# hlooo namasteey
-
-aadham sabhaku namaskaram
-That's the complete README content currently available.
-
-Repository details:
-
-Owner: Balujinagam17
-
-Repository: chatgpt
-
-Branch: main
-
-Visibility: Public
-
-Files: README.md
-
-One important confirmation: Yes, I can access and read files from your public GitHub repository using its link in a new chat, subject to access and retrieval availability. You can now start testing your external-memory idea.
-
-
-Convert to PDF
-whatisthe limit if the readme file of a repository
-GitHub does not impose a small, separate word limit on a README.md file. You can store a substantial amount of conversation history in it.
-
-However, there are two different limits to understand:
-
-GitHub storage limit: How much content GitHub allows you to store.
-
-ChatGPT retrieval limit: How much content I can successfully retrieve and process from the README in one request.
-
-These are not the same.
-
-1. Actual GitHub limits
-Item
-
-Limit
-
-README displayed on repository homepage
-
-500 KiB
-
-Markdown preview (general)
-
-Around 2 MB
-
-Browser upload per file
-
-25 MB
-
-Git file hard limit
-
-100 MB
-
-Recommended repository size
-
-Under 1 GB
-
-Sources: 
-
-GitHub Docs
-+2
-
-Important: GitHub truncates README content beyond 500 KiB on the repository homepage, even though the underlying file can contain more.
-
-2. What I recommend for your AI memory
-Don't store everything in one README.
-
-Use this architecture:
-
-chatgpt/
-│
-├── README.md
-│
-├── MASTER_CONTEXT.md
-│
-├── conversations/
-│   ├── 2026-12-28.md
-│   ├── 2026-12-27.md
-│   └── ...
-│
-├── projects/
-│   ├── palmistry.md
-│   ├── ai-agent.md
-│   └── food-management.md
-│
-└── index.md
-README.md – Instructions for retrieving memory.
-
-MASTER_CONTEXT.md – Important long-term context.
-
-conversations/ – Complete conversation transcripts.
-
-projects/ – Project-specific history.
-
-index.md – Links to all stored information.
-
-This way, I can retrieve only the relevant files instead of processing your entire history every time.
-
-3. One important distinction
-GitHub storage capacity is not the same as my context-processing capacity.
-
-Even if you store 10 MB of conversation history, I shouldn't attempt to read all 10 MB in one request. We should retrieve relevant files selectively.
-
-My recommendation: Keep README below 100 KB and use separate Markdown files for everything else.
-
-You can refer to the official GitHub README documentation for more details.
-
-
-i have updated the file in that link . so access the updated file now from that link and just use the context dont need all the content , just give the summary of the content in the file.
-https://github.com/Balujinagam17/chatgpt
-I accessed your updated repository, but the README content currently returned by GitHub is still the original two-line version.
-What I can currently see
-- Repository: chatgpt
-- Branch: main
-- Files: README.md
-- Latest visible history: 2 commits.
-- README content:
-  - # hlooo namasteey
-  - aadham sabhaku namaskaram
-Updated content not visible yet
-It is possible that the update hasn't been committed or GitHub hasn't reflected it in the retrieved page.
-
-Please send the direct README link:
-
-https://raw.githubusercontent.com/Balujinagam17/chatgpt/main/README.md
-
-I'll read that file and give you only its contextual summary, without reproducing the entire content.
-
-why u are unable to access the updtaed content , i have given access to you but y u cant accesss and update the new content
-You're right to question this. The problem was not that you failed to give access. I made an incorrect assumption in my previous responses: I treated the old cached README content as the latest version without checking the raw GitHub file.
-
-I have now directly opened your raw README URL, and I can access the updated content.
-Updated README successfully retrieved
-What happened?
-1. You updated your README.md on GitHub.
-2. I initially accessed the repository's rendered page, which returned old content.
-3. I incorrectly concluded that your update wasn't visible.
-4. I then opened the raw file directly, which returned the updated version.
-Here is the direct source I successfully accessed:
-View your latest README.mdWhat I learned from your updated file:
-
-Your README contains our conversation history, including:
-- Your original idea of building an external AI memory system.
-- Our GitHub-based memory architecture discussion.
-- Repository access and README retrieval.
-- GitHub README size and storage limitations.
-- Recommended structure for storing conversations, projects and master context.
-The file currently contains 259 lines. GitHub
-
-Going forward
-Let's follow one rule:
-
-Always read the RAW GitHub URL instead of relying on the repository homepage's cached content.
-
-When you give me your repository link in a new chat, I'll use its raw file URL to retrieve the content, then summarize the relevant context before continuing.
-
-One limitation: I can read and retrieve your updates, but I cannot independently modify your GitHub files unless an appropriate GitHub integration or write-enabled workflow is connected.
+Virat Kohli in an Audi Q7 commercial
+In 2008, Kohli was approached by sports agent Bunty Sajdeh of Cornerstone Sport and Entertainment after his notable performance in the ICC Under-19 World Cup. Sajdeh was impressed with Kohli's leadership skills and attitude and saw great potential in the young cricketer. After being recommended by Yuvraj Singh, Kohli was signed to Cornerstone Sport and Entertainment.[205] Over the years, Kohli's brand endorsemen
